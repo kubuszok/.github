@@ -39,18 +39,27 @@ migrate whole codebase gradually, cross-compiling 1 service at a time, and maint
 Utilities enabling: building Scala Native artifacts for multiple architectures on a single machine, packaging jlink for multiple operating systems,
 shipping native components with your libraries to enable the above:
 
- * [**multiarch-scala**](https://github.com/kubuszok/multiarch-scala):
+ * [**multiarch-scala**](https://github.com/kubuszok/multiarch-scala) ([Releases](https://github.com/kubuszok/multiarch-scala/releases)):
    - a sbt plugin for Scala Native that automatically extracts the libraries it links against and configures linker flags
    - a sbt plugin for Scala Native that uses Zig to build native artifacts for multiple architectures on the same machine
    - a sbt plugin for Scala JVM that packages jlink for multiple operating systems on the same machine
    - a CURL provider for Scala Native (so that your Scala Native libraries depending on libcurl without an additional installation)
- * [**curl-natives**](https://github.com/kubuszok/curl-natives) - Builds native curl bindings for Scala Native
- * [**scala-sax-parser**](https://github.com/kubuszok/scala-sax-parser) - cleanroom implementation of a SAX parser for Scala Native and Scala.js
+ * [**curl-natives**](https://github.com/kubuszok/curl-natives) ([Releases](https://github.com/kubuszok/curl-natives/releases)) - Builds native curl bindings for Scala Native
+ * [**scala-sax-parser**](https://github.com/kubuszok/scala-sax-parser) ([Releases](https://github.com/kubuszok/scala-sax-parser/releases)) - cleanroom implementation of a SAX parser for Scala Native and Scala.js
 
 ---
 
 > [!note]
 > Work in Progress - these libraries might not be released yet, and everything could still be changed/rewritten.
+
+## Automatic library porting
+
+Tools for porting existing libraries to Scala, used to create the SGE and SSG below:
+
+ * [**re-scale**](https://github.com/kubuszok/re-scale) ([Releases](https://github.com/kubuszok/re-scale/releases)) - a CLI supporting porting libraries to Scala with coding agents: guards which commands
+   the agents can run, tracks the state of the migration between sessions, and detects shortcuts and missing parts in the ported code
+ * [**Baltic Porter**](https://github.com/kubuszok/balticporter) - a deterministic engine porting Java libraries to Scala 3 (JVM, Scala.js and Scala Native): applies configurable
+   translation rules to the original sources, so the port is generated on every build instead of being edited by hand
 
 ## Scala Game Engine (SGE)
 
