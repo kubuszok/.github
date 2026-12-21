@@ -2,11 +2,13 @@
 
 The ecosystem aiming to advance the typeclass-derivation and metaprogramming state of the art:
 
- * [**Hearth**](https://github.com/kubuszok/hearth) - the first standard library for macros: aims to make it easier to implement the most common
+ * [**Hearth**](https://github.com/kubuszok/hearth) ([Read the Docs](https://scala-hearth.readthedocs.io), [Releases](https://github.com/kubuszok/hearth/releases)) - the first standard library for macros: aims to make it easier to implement the most common
    macro-use cases, allow sharing the logic between 2.13 and 3.3+, establish good practices and patterns enabling better libraries UX
- * [**Kindlings**](https://github.com/kubuszok/kindlings) - the incubator for Hearth-based libraries. Let us test APIs in practice, let users
+ * [**Kindlings**](https://github.com/kubuszok/kindlings) ([Read the Docs](https://kindlings.readthedocs.io), [Releases](https://github.com/kubuszok/kindlings/releases)) - the incubator for Hearth-based libraries. Let us test APIs in practice, let users
    test our solutions and give us feedback, shows how Hearth can be used in practice by both humans and LLMs
- * [**Pipez**](https://github.com/kubuszok/pipez) - rewriting data with an arbitrary effect. It handles the use case droped by [Chimney](https://github.com/scalalandio/chimney) (`TransformerF`), while also serving as a testing ground for techinques that will land in Chimney (currently, spearheading Hearth as a new foundation)
+ * [**Pipez**](https://github.com/kubuszok/pipez) - rewriting data with an arbitrary effect. It handles the use case dropped by [Chimney](https://github.com/scalalandio/chimney) (`TransformerF`), while also serving as a testing ground for techinques that will land in Chimney (currently, spearheading Hearth as a new foundation)
+
+Hearth is the new foundation of 2.0.0+ version of [Chimney](https://github.com/scalalandio/chimney) ([Read the Docs](https://chimney.readthedocs.io), [Releases](https://github.com/scalalandio/chimney/releases)) as well!
 
 ## Scala 2.13 <-> Scala 3 migration helpers
 
@@ -16,10 +18,10 @@ partial/full support on Scala 3.
 Not aimed to use them as a permanent solution, but intended to be good enough to cross-compile existing 2.13 services with Scala 3,
 migrate whole codebase gradually, cross-compiling 1 service at a time, and maintain dual release long enough to make dropping 2.13 safe.
 
- * [**scala-newtype-compat**](https://github.com/kubuszok/scala-newtype-compat) - compatibility layer which:
+ * [**scala-newtype-compat**](https://github.com/kubuszok/scala-newtype-compat) ([Releases](https://github.com/kubuszok/scala-newtype-compat/releases)) - compatibility layer which:
    - reimplements Scala 2 macro annotations as a compiler plugin
    - uses Scala 2.13 artifacts in Scala 3 via for3_use2.13 via our (empty) artifact
- * [**refined-compat**](https://github.com/kubuszok/refined-compat) - compatibility layer which:
+ * [**refined-compat**](https://github.com/kubuszok/refined-compat) ([Releases](https://github.com/kubuszok/refined-compat/releases)) - compatibility layer which:
    - reimplements `import eu.timepit.refined.auto._` using Hearth under `import hearth.refined.auto._` to allow 2.13/3 cross-compilation
    - reimplements `import eu.timepit.refined.refineMV` using Hearth under `import hearth.refined.refineMV` to allow 2.13/3 cross-compilation
 
