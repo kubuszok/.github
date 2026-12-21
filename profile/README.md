@@ -10,6 +10,15 @@ The ecosystem aiming to advance the typeclass-derivation and metaprogramming sta
 
 Hearth is the new foundation of 2.0.0+ version of [Chimney](https://github.com/scalalandio/chimney) ([Read the Docs](https://chimney.readthedocs.io), [Releases](https://github.com/scalalandio/chimney/releases)) as well!
 
+## Development and Maintenance
+
+Tools helping to keep Scala codebases and their documentation in a good shape:
+
+ * [**arch4s**](https://github.com/kubuszok/arch4s) ([Read the Docs](https://arch4s.readthedocs.io), [Releases](https://github.com/kubuszok/arch4s/releases)) - architecture testing for Scala 3, inspired by [ArchUnit](https://github.com/TNG/ArchUnit): checks
+   the rules about your packages, types and their dependencies in any test framework, using TASTy files instead of JVM bytecode
+ * [**scala-cli-md-spec**](https://github.com/kubuszok/scala-cli-md-spec) ([Read the Docs](https://scala-cli-md-spec.readthedocs.io), [Releases](https://github.com/kubuszok/scala-cli-md-spec/releases)) - turns Markdown documentation into tests: each document becomes
+   a test suite and each Scala CLI snippet a test case, so that examples in the docs always compile and work as described
+
 ## Scala 2.13 <-> Scala 3 migration helpers
 
 Libraries created to unblock cross-compilation of services writeen in Scala 2.13, which are relying on libraries missing
