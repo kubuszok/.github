@@ -4,7 +4,7 @@ Tools helping to keep Scala codebases and their documentation in a good shape:
 
  * [**arch4s**](https://github.com/kubuszok/arch4s) ([Read the Docs](https://arch4s.readthedocs.io), [Releases](https://github.com/kubuszok/arch4s/releases)) - architecture testing for Scala 3, inspired by [ArchUnit](https://github.com/TNG/ArchUnit): checks
    the rules about your packages, types and their dependencies in any test framework, using TASTy files instead of JVM bytecode
- * [**Scala-cli.md Spec**](https://github.com/kubuszok/scala-cli-md-spec) ([Read the Docs](https://scala-cli-md-spec.readthedocs.io), [Releases](https://github.com/kubuszok/scala-cli-md-spec/releases)) - turns Markdown documentation into tests: each document becomes
+ * [**ScalaCLI.md Spec**](https://github.com/kubuszok/scala-cli-md-spec) ([Read the Docs](https://scala-cli-md-spec.readthedocs.io), [Releases](https://github.com/kubuszok/scala-cli-md-spec/releases)) - turns Markdown documentation into tests: each document becomes
    a test suite and each Scala CLI snippet a test case, so that examples in the docs always compile and work as described
 
 ## Macros and Metaprogramming
